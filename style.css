@@ -1,0 +1,32 @@
+
+        body {
+            background-color: #DCD0A8;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgb(231, 188, 71);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        ul {
+            display: flex;
+            gap: 2rem;
+        }
+
+        ul li {
+            list-style: none;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: rgb(148, 243, 59);
+            font-weight: lighter;
+        }
+        .nav-logo{
+            margin-left: 1rem;
+        }
+ 
